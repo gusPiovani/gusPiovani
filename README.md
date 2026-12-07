@@ -9,8 +9,7 @@
     <a href="#">#</a>
   </samp>
 </p>
- 
-### Certificações
+
 <div align="center">
  <div style="display:flex;">
     <!-- Introduction to Cybersecurity -->
